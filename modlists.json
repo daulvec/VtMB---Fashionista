@@ -20,7 +20,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/daulvec/VtMB---Fashionista/main/img/Splash%20Design.webp",
       "readme": "https://github.com/daulvec/VtMB---Fashionista",
-      "download": "https://authored-files.wabbajack.org/Fashionista-Steam. - 3.0.2.wabbajack_011167a1-da70-4f24-8db4-165b8cea6736",
+      "download": "https://authored-files.wabbajack.org/Fashionista-Steam. - 3.0.3.wabbajack_d0e7c97a-588d-4f31-b78f-a0ca378fe3d4",
       "machineURL": "Fashionista",
       "discordURL": "https://discord.gg/iAmModlist",
       "websiteURL": "",
@@ -32,17 +32,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "1wseuYxrIIs=",
-      "Size": 107726255,
-      "NumberOfArchives": 1040,
-      "SizeOfArchives": 72953785877,
-      "NumberOfInstalledFiles": 504930,
-      "SizeOfInstalledFiles": 96851122132,
-      "TotalSize": 169804908009
+      "Hash": "bqWK9Uh5wIg=",
+      "Size": 180373672,
+      "NumberOfArchives": 1042,
+      "SizeOfArchives": 70976148851,
+      "NumberOfInstalledFiles": 504292,
+      "SizeOfInstalledFiles": 96852972421,
+      "TotalSize": 167829121272
     },
-    "version": "3.0.2",
+    "version": "3.0.3",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-02T20:53:16.4213458Z",
+    "dateUpdated": "2026-12-05T06:43:36.0282592Z",
     "repositoryName": ""
   },
   {
