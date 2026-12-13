@@ -65,7 +65,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/daulvec/VtMB---Fashionista/main/img/RTX.webp",
       "readme": "https://iunpause.com/FashionistaRTX/Fashion-RTX.html",
-      "download": "https://authored-files.wabbajack.org/Fashionista RTX Mod 0.1.2.wabbajack_9f2a0f52-7dcd-4b91-bdc7-4592c89d2d52",
+      "download": "https://authored-files.wabbajack.org/Fashionista RTX Mod 1.0.wabbajack_0f15a8c2-40f7-4071-aef0-0c6255693501",
       "machineURL": "FashionistaRTX",
       "discordURL": "https://discord.gg/iAmModlist",
       "websiteURL": "https://iunpause.com/",
@@ -77,17 +77,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "YhB4O1/7DuY=",
-      "Size": 1762445,
-      "NumberOfArchives": 5318,
-      "SizeOfArchives": 13584725217,
-      "NumberOfInstalledFiles": 27608,
-      "SizeOfInstalledFiles": 18972210221,
-      "TotalSize": 32556935438
+      "Hash": "fyANjblRVdU=",
+      "Size": 47499342,
+      "NumberOfArchives": 5482,
+      "SizeOfArchives": 38363442241,
+      "NumberOfInstalledFiles": 112925,
+      "SizeOfInstalledFiles": 90271362656,
+      "TotalSize": 128634804897
     },
-    "version": "0.1.2",
+    "version": "1.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-03-16T17:24:58.8664988Z",
+    "dateUpdated": "2026-12-13T22:48:28.1818026Z",
     "repositoryName": ""
   },
   {
